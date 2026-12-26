@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+.vercel/
+.env*
+!.env.example
+cache/
+coverage/
+*.log
+.DS_Store
+.vscode/
